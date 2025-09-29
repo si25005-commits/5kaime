@@ -1,0 +1,7 @@
+body { font-family: 'Hiragino Sans', 'Noto Sans JP', sans-serif; line-height:1.8; margin:0; padding:0; background:#f0f4f8; color:#333;}
+header { background: linear-gradient(90deg, #005f73, #0a9396); color:#fff; padding:1rem 2rem; display:flex; justify-content:space-between; flex-wrap:wrap;}
+header h1 { margin:0; font-size:1.3rem;}
+nav a { color:#fff; margin:0 0.5rem; text-decoration:none; font-weight:bold;}
+nav a:hover { opacity:0.7;}
+section { max-width:900px; margin:2rem auto; background:#fff; padding:2rem; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1);}
+footer { background:#005f73; color:#fff; text-align:center; padding:1rem; margin-top:2rem;}
